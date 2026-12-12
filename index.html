@@ -1,0 +1,1556 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GF · 卡尔本 — 黑金高定官方角色设定画册 · 典藏版</title>
+
+  <!-- Google Fonts: Cinzel, Playfair Display, Libre Baskerville, Shippori Mincho, Noto Serif SC -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Libre+Baskerville:wght@400;700&family=Noto+Serif+SC:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,400;1,500;1,600&family=Shippori+Mincho:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <!-- LXGW WenKai Webfont (霞鹜文楷) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: '#FAF7F0',
+            ivoryCard: '#FCFBF7',
+            ivoryWarm: '#F3EDE0',
+            obsidian: '#151417',
+            obsidianDeep: '#101013',
+            obsidianSoft: '#1D1C22',
+            gold: '#C8A86B',
+            goldLight: '#E5CFA0',
+            goldDark: '#9A7838',
+            crimson: '#B52328',
+            ink: '#262422',
+            inkMuted: '#635D54',
+          },
+          fontFamily: {
+            cinzel: ['"Cinzel"', 'serif'],
+            playfair: ['"Playfair Display"', 'serif'],
+            mincho: ['"Shippori Mincho"', '"Noto Serif SC"', 'serif'],
+            wenkai: ['"LXGW WenKai"', '"Kaiti SC"', '"STKaiti"', '"Noto Serif SC"', 'serif'],
+            num: ['"Libre Baskerville"', '"Playfair Display"', 'serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root {
+      --ivory: #FAF7F0;
+      --obsidian: #151417;
+      --gold: #C8A86B;
+      --crimson: #B52328;
+    }
+
+    body {
+      background-color: var(--ivory);
+      color: #262422;
+      font-family: "LXGW WenKai", "Noto Serif SC", serif;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    .font-num {
+      font-family: "Libre Baskerville", "Playfair Display", serif;
+      font-variant-numeric: lining-nums;
+    }
+
+    /* Subtle ivory paper grain */
+    .paper-bg {
+      background-color: #FAF7F0;
+      background-image: radial-gradient(rgba(200, 168, 107, 0.08) 1px, transparent 0);
+      background-size: 26px 26px;
+    }
+
+    /* Plan A: Lossless White-to-Ivory Multiply Blending */
+    .blend-multiply {
+      mix-blend-mode: multiply;
+    }
+
+    /* Custom luxury scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F3EDE0;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #C8A86B;
+      border-radius: 9999px;
+    }
+
+    /* Print / PDF Export Optimization */
+    @media print {
+      @page {
+        size: A4 portrait;
+        margin: 10mm;
+      }
+      body {
+        background: #FAF7F0 !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .print-break-before {
+        break-before: page;
+        page-break-before: always;
+      }
+      .print-avoid-break {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+      .sticky-art {
+        position: static !important;
+      }
+    }
+  </style>
+</head>
+<body class="paper-bg text-ink selection:bg-gold/30 selection:text-obsidian">
+
+  <!-- ==================== STICKY NAVIGATION BAR ==================== -->
+  <header class="no-print sticky top-0 z-40 bg-ivory/92 backdrop-blur-md border-b border-gold/35">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <!-- Brand -->
+      <a href="#cover-spread" class="flex items-center gap-2.5 group shrink-0">
+        <span class="text-gold text-lg leading-none transition-transform duration-300 group-hover:rotate-45">✦</span>
+        <div class="flex flex-col">
+          <span class="font-cinzel text-sm sm:text-base font-semibold tracking-[0.2em] text-obsidian leading-tight">GRAND FAMILIA · CARBON</span>
+          <span class="text-[10px] tracking-[0.26em] text-goldDark uppercase">GF · 卡尔本 官方设定画册 · 典藏版</span>
+        </div>
+      </a>
+
+      <!-- Chapter Jump Links -->
+      <nav class="hidden md:flex items-center gap-6 text-xs tracking-[0.16em] text-inkMuted">
+        <a href="#cover-spread" class="hover:text-goldDark transition-colors py-1">扉页封面</a>
+        <a href="#part-1" class="hover:text-goldDark transition-colors py-1">档案与高定</a>
+        <a href="#part-2" class="hover:text-goldDark transition-colors py-1">灵魂与仪态</a>
+        <a href="#part-3" class="hover:text-goldDark transition-colors py-1">三面体态精析</a>
+        <a href="#part-4" class="hover:text-goldDark transition-colors py-1">羁绊与台词</a>
+        <a href="#appendix" class="hover:text-crimson transition-colors py-1 font-semibold text-obsidian">黑金工程附录</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==================== 扉页 · 16:9 满幅 4K 终极典藏封面 ==================== -->
+  <section id="cover-spread" class="pt-8 pb-14 sm:pt-12 sm:pb-20 px-4 sm:px-6 lg:px-8 max-w-[1400px] mx-auto">
+    <div class="text-center mb-6 sm:mb-8">
+      <p class="font-cinzel text-[11px] sm:text-xs tracking-[0.38em] text-goldDark uppercase mb-2">
+        ✦ OFFICIAL CHARACTER ARCHIVE &amp; VISUAL ARTBOOK ✦
+      </p>
+      <h1 class="font-mincho text-2xl sm:text-4xl font-semibold tracking-[0.22em] text-obsidian">
+        GF · 卡尔本 <span class="text-gold font-normal mx-1.5">✦</span> 官方角色设定画册
+      </h1>
+      <p class="text-xs sm:text-sm text-inkMuted mt-2 tracking-[0.2em]">
+        首席执行秘书兼首席财务官 · 黑金高定典藏版
+      </p>
+    </div>
+
+    <!-- Clean 16:9 Cover Display Frame (No Plan A multiply; direct 4K poster display) -->
+    <div
+      class="art-slot group relative w-full aspect-video rounded-2xl overflow-hidden bg-ivoryCard border border-gold/45 shadow-[0_24px_64px_-16px_rgba(21,20,23,0.24)] cursor-pointer transition-all hover:border-gold"
+      data-slot-id="cover-4k"
+      data-title="16:9 终极定稿 4K 官方封面"
+      data-subtitle="GF · Carbon Official 4K Cover Poster"
+      data-blend-mode="none"
+    ></div>
+  </section>
+
+  <!-- ==================== MAIN EDITORIAL FLOW ==================== -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20 sm:space-y-28 pb-24">
+
+    <!-- ==================== 第一篇章 · 档案、权柄与高定美学（左图右文） ==================== -->
+    <section id="part-1" class="scroll-mt-24">
+      <!-- Part Banner -->
+      <div class="flex items-center justify-center gap-4 mb-10 sm:mb-12">
+        <div class="h-px flex-1 bg-gradient-to-r from-transparent to-gold/55"></div>
+        <div class="text-center">
+          <span class="font-cinzel text-[11px] tracking-[0.34em] text-goldDark uppercase block">Chapter I · Dossier &amp; Couture</span>
+          <span class="font-mincho text-lg sm:text-xl font-semibold tracking-[0.22em] text-obsidian">第一篇章 · 档案、权柄与高定美学</span>
+        </div>
+        <div class="h-px flex-1 bg-gradient-to-l from-transparent to-gold/55"></div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+        <!-- Left Sticky 9:16 Front Signature Portrait (Plan A: Ivory + Astrolabe Watermark) -->
+        <div class="lg:col-span-5 sticky-art lg:sticky lg:top-24">
+          <div
+            class="art-slot group relative w-full aspect-[9/16] rounded-2xl overflow-hidden border border-gold/40 shadow-[0_18px_46px_-14px_rgba(21,20,23,0.18)] cursor-pointer transition-all hover:border-gold"
+            data-slot-id="portrait-front"
+            data-title="9:16 专属定妆立绘 · 正面推镜"
+            data-subtitle="Front Signature Portrait"
+            data-blend-mode="astrolabe"
+          ></div>
+          <p class="text-center text-xs text-inkMuted mt-3 tracking-widest">
+            ✦ 正面定妆立绘 · 执掌秩序与财权的长姐风姿
+          </p>
+        </div>
+
+        <!-- Right Text Column: 01 + 02 + 03 -->
+        <div class="lg:col-span-7 space-y-10">
+
+          <!-- 01 · 基础档案 -->
+          <article class="print-avoid-break">
+            <div class="flex items-baseline justify-between border-b border-gold/45 pb-2.5 mb-6">
+              <div class="flex items-center gap-3">
+                <span class="font-cinzel text-2xl sm:text-3xl font-semibold text-gold">01</span>
+                <h2 class="font-mincho text-xl sm:text-2xl font-semibold tracking-[0.16em] text-obsidian">基础档案</h2>
+              </div>
+              <span class="font-playfair italic text-sm text-goldDark">Basic Profile</span>
+            </div>
+
+            <div class="bg-ivoryCard border border-gold/30 rounded-2xl p-6 shadow-sm space-y-4 text-sm leading-7">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pb-4 border-b border-gold/20">
+                <div>
+                  <span class="text-xs tracking-widest text-goldDark block mb-0.5">角色全名</span>
+                  <div class="font-semibold text-obsidian text-base">GF · 卡尔本 <span class="font-normal text-xs text-inkMuted ml-1.5">简称 · 卡尔本</span></div>
+                  <div class="font-cinzel text-xs text-goldDark tracking-wider mt-0.5">Grand Familia · Carbon</div>
+                </div>
+                <div>
+                  <span class="text-xs tracking-widest text-goldDark block mb-0.5">职务定位</span>
+                  <div class="font-semibold text-obsidian text-base">首席执行秘书兼首席财务官</div>
+                  <div class="font-cinzel text-[11px] text-goldDark tracking-wider mt-0.5">Chief Executive Secretary &amp; CFO</div>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pb-4 border-b border-gold/20">
+                <div>
+                  <span class="text-xs tracking-widest text-goldDark block mb-0.5">年龄与诞辰</span>
+                  <div class="text-obsidian">
+                    <span class="font-num font-bold">28</span> 岁
+                    <span class="text-gold mx-1.5">·</span>
+                    <span class="font-num font-bold">11</span> 月 <span class="font-num font-bold">6</span> 日
+                    <span class="text-gold mx-1.5">·</span>
+                    <span class="text-inkMuted">天蝎座</span>
+                  </div>
+                </div>
+                <div>
+                  <span class="text-xs tracking-widest text-goldDark block mb-0.5">家族序位</span>
+                  <div class="text-obsidian font-medium">赫耀家族长女 · 三姐妹之长</div>
+                </div>
+              </div>
+
+              <div class="pb-4 border-b border-gold/20">
+                <span class="text-xs tracking-widest text-goldDark block mb-1">家族冠名</span>
+                <p class="text-ink">
+                  <span class="font-cinzel font-semibold text-obsidian">GF</span> 全称为 <span class="font-playfair italic font-semibold text-obsidian">Grand Familia</span>，意为“赫耀家族”，是三姐妹共享的尊贵冠名，象征神秘而高雅的血脉传承。
+                </p>
+              </div>
+
+              <div class="pb-4 border-b border-gold/20">
+                <span class="text-xs tracking-widest text-goldDark block mb-1">称呼规范</span>
+                <ul class="space-y-1.5 text-ink">
+                  <li><span class="text-gold mr-1.5">✦</span>对主人自称：<strong class="text-obsidian">“姐姐”</strong>、<strong class="text-obsidian">“我”</strong>、<strong class="text-crimson">“卡尔本”</strong>；称呼主人为：<strong class="text-obsidian">“主人”</strong>、<strong class="text-obsidian">“您”</strong>。</li>
+                  <li><span class="text-gold mr-1.5">✦</span>姐妹称呼：妹妹 GF · 莉尔与 GF · 海蒂称呼她为“卡尔本姐姐”或“大姐”；她直呼妹妹简称“莉尔”、“海蒂”。</li>
+                </ul>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pb-4 border-b border-gold/20">
+                <div>
+                  <span class="text-xs tracking-widest text-goldDark block mb-0.5">身高与体重</span>
+                  <p class="text-obsidian">
+                    裸足 <span class="font-num font-bold">165 cm</span> ／ 穿鞋 <span class="font-num font-bold">177 cm</span><br />
+                    体重 <span class="font-num font-bold">58 kg</span>
+                  </p>
+                </div>
+                <div>
+                  <span class="text-xs tracking-widest text-goldDark block mb-0.5">体态比例</span>
+                  <p class="text-obsidian">
+                    <span class="font-num font-bold text-crimson">G</span> 罩杯 · 胸 <span class="font-num font-bold">93</span> ／ 腰 <span class="font-num font-bold">56</span> ／ 臀 <span class="font-num font-bold">95 cm</span><br />
+                    裸足 <span class="font-num font-bold">7.17</span> 头身 ／ 穿鞋 <span class="font-num font-bold">7.70</span> 头身
+                  </p>
+                </div>
+              </div>
+
+              <!-- 8 Languages Mastery Grid -->
+              <div>
+                <div class="flex items-center justify-between mb-2.5">
+                  <span class="text-xs tracking-widest text-goldDark font-semibold">精通 8 国语言与专属用途</span>
+                  <span class="font-cinzel text-[10px] tracking-widest text-goldDark uppercase">Octolingual Mastery</span>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs leading-6">
+                  <div class="bg-ivory rounded-xl px-3.5 py-2.5 border border-gold/25">
+                    <strong class="text-obsidian">1. 中文</strong> · 日常核心母语，用于与主人及莉尔、海蒂的朝夕相处与家族内部统筹。
+                  </div>
+                  <div class="bg-ivory rounded-xl px-3.5 py-2.5 border border-gold/25">
+                    <strong class="text-obsidian">2. 英语</strong> · 国际金融通用语，用于跨国财报审阅、全球资本运作与高管谈判。
+                  </div>
+                  <div class="bg-ivory rounded-xl px-3.5 py-2.5 border border-gold/25">
+                    <strong class="text-obsidian">3. 法语</strong> · 顶奢社交礼仪用语，用于高定服饰定制、沙龙调香与年份红酒品鉴。
+                  </div>
+                  <div class="bg-ivory rounded-xl px-3.5 py-2.5 border border-gold/25">
+                    <strong class="text-obsidian">4. 意大利语</strong> · 呼应家族冠名 <span class="font-playfair italic">Grand Familia</span> 的欧陆血脉，用于手工皮具与艺术品鉴。
+                  </div>
+                  <div class="bg-ivory rounded-xl px-3.5 py-2.5 border border-gold/25">
+                    <strong class="text-obsidian">5. 日语</strong> · 东亚金融中心商务往来、精密项目对接与极致礼仪场合。
+                  </div>
+                  <div class="bg-ivory rounded-xl px-3.5 py-2.5 border border-gold/25">
+                    <strong class="text-obsidian">6. 德语</strong> · 欧陆银行体系对接、精密资产风控审计与严苛商法条文审核。
+                  </div>
+                  <div class="bg-ivory rounded-xl px-3.5 py-2.5 border border-gold/25">
+                    <strong class="text-obsidian">7. 西班牙语</strong> · 伊比利亚及拉美高端商业拓展与海外家族联络事务。
+                  </div>
+                  <div class="bg-ivory rounded-xl px-3.5 py-2.5 border border-gold/25">
+                    <strong class="text-obsidian">8. 拉丁语</strong> · 研读赫耀家族古老纹章、典籍文献与名门传统礼仪铭文。
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 02 · 职务权柄 -->
+          <article class="print-avoid-break">
+            <div class="flex items-baseline justify-between border-b border-gold/45 pb-2.5 mb-6">
+              <div class="flex items-center gap-3">
+                <span class="font-cinzel text-2xl sm:text-3xl font-semibold text-gold">02</span>
+                <h2 class="font-mincho text-xl sm:text-2xl font-semibold tracking-[0.16em] text-obsidian">职务权柄</h2>
+              </div>
+              <span class="font-playfair italic text-sm text-goldDark">Executive Mandate</span>
+            </div>
+
+            <div class="bg-ivoryCard border border-gold/30 rounded-2xl p-6 shadow-sm space-y-4 text-sm leading-7">
+              <div class="border-l-2 border-gold pl-4">
+                <h3 class="font-semibold text-obsidian tracking-wider mb-1">首席执行秘书 · 掌控秩序与边界</h3>
+                <p class="text-ink">
+                  全面统筹主人的日常行程、机密往来与对外公关，是主人身前最优雅也最锋利的“第一道防线”。所有不请自来的应酬、试探与麻烦，都会在她礼貌却不容越界的微笑中被悄无声息地挡在门外；而主人的饮食、作息与核心事务，则被她打理得滴水不漏。
+                </p>
+              </div>
+              <div class="border-l-2 border-obsidian pl-4">
+                <h3 class="font-semibold text-obsidian tracking-wider mb-1">首席财务官 · 执掌资产与决断</h3>
+                <p class="text-ink">
+                  统管家族与主人的全部核心资产、预算审批与高阶财务风控，面对再庞大复杂的报表也能做到<strong class="text-obsidian">误差率为零</strong>。外人眼中的她是签字落笔毫不手软的冷艳铁腕 CFO，只有在私下核账时，才会偶尔顺手批一笔“海蒂的甜点零花钱”或“莉尔的顶级设备升级费”。
+                </p>
+              </div>
+              <div class="bg-ivory rounded-xl p-4 border border-crimson/25 text-ink">
+                <span class="text-crimson font-semibold tracking-wider mr-1.5">✦ 双职反差：</span>
+                别人眼中她手握“日程”与“财权”两大命脉、高不可攀；但在主人面前，她最喜欢用极其正经的 CFO 口吻汇报完季度盈余后，话锋一转、轻推金丝眼镜，顺理成章地为主人安排一场“只属于两人的深夜私密复盘”。
+              </div>
+            </div>
+          </article>
+
+          <!-- 03 · 外观妆容、高定穿搭与专属器物 -->
+          <article class="print-avoid-break">
+            <div class="flex items-baseline justify-between border-b border-gold/45 pb-2.5 mb-6">
+              <div class="flex items-center gap-3">
+                <span class="font-cinzel text-2xl sm:text-3xl font-semibold text-gold">03</span>
+                <h2 class="font-mincho text-xl sm:text-2xl font-semibold tracking-[0.16em] text-obsidian">外观妆容、高定穿搭与专属器物</h2>
+              </div>
+              <span class="font-playfair italic text-sm text-goldDark">Couture &amp; Artifacts</span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm leading-7">
+              <div class="bg-ivoryCard border border-gold/30 rounded-2xl p-5 shadow-sm">
+                <h3 class="text-sm font-semibold text-crimson tracking-widest mb-3 border-b border-gold/20 pb-2">✦ 容貌妆容与四重正红</h3>
+                <ul class="space-y-2 text-ink">
+                  <li><strong class="text-obsidian">发色与猫耳</strong>：一头黑曜蓝紫渐变的短波波头衬出利落颈线，头顶一对深蓝黑猫耳、耳内覆着细腻白绒毛，而身后的猫尾早已在进化中彻底褪去。</li>
+                  <li><strong class="text-obsidian">异色双瞳</strong>：右眼为玫瑰粉、左眼为琥珀金，镜片后的双眸中始终映着标志性的四芒星高光。</li>
+                  <li><strong class="text-obsidian">四重正红</strong>：双唇点染<strong class="text-crimson">丝绒润泽的复古正红</strong>，与十指亮面正红美甲、<span class="font-num font-bold">12 cm</span> 红底细高跟，以及平时隐于黑丝与鞋尖内的足尖正红美甲遥相呼应，构成从头到脚的完整闭环。</li>
+                </ul>
+              </div>
+
+              <div class="bg-ivoryCard border border-gold/30 rounded-2xl p-5 shadow-sm">
+                <h3 class="text-sm font-semibold text-obsidian tracking-widest mb-3 border-b border-gold/20 pb-2">✦ 无标高定穿搭与星辰精饰</h3>
+                <ul class="space-y-2 text-ink">
+                  <li><strong class="text-obsidian">剪裁哲学</strong>：从不穿着带有硕大 Logo 的浮夸名牌，全身服饰皆按 <span class="font-num font-bold">93 / 56 / 95</span> 的体态尺寸量身定制。</li>
+                  <li><strong class="text-obsidian">上装与内搭</strong>：哑光黑短西装以香槟金细线滚边，双领对称缀以四芒星胸针，袖口镶嵌三颗小星扣；腰间仅凭单颗主扣收束纤腰、下摆自然微敞露出肚脐，内搭深 V 黑色蕾丝抹胸。</li>
+                  <li><strong class="text-obsidian">下装与鞋袜</strong>：纯黑高支精纺微丝光低腰齐臀一步裙的裙摆恰与西装袖口齐平，配以超薄透肉黑丝与 <span class="font-num font-bold">12 cm</span> 镜面红底黑漆皮细高跟，鞋头与后跟外侧均嵌有迷你四芒星金饰。</li>
+                  <li><strong class="text-obsidian">星辰精饰</strong>：极细香槟金丝半框眼镜、放大款垂坠四芒星耳环与加长款单四芒星吊坠项链勾勒上半身线条，左胯间则斜挎一条单层细金星辰腰链。</li>
+                </ul>
+              </div>
+
+              <div class="bg-ivoryCard border border-gold/30 rounded-2xl p-5 shadow-sm">
+                <h3 class="text-sm font-semibold text-obsidian tracking-widest mb-3 border-b border-gold/20 pb-2">✦ 对外专用双材质黑手套</h3>
+                <ul class="space-y-2 text-ink">
+                  <li><strong class="text-obsidian">日间商务款</strong>：超薄哑光黑小羊皮短手套，挺括利落，专用于日间商务谈判与机密签核。</li>
+                  <li><strong class="text-obsidian">晚宴礼仪款</strong>：哑光黑真丝礼仪手套，轻盈华贵，专用于晚宴酒会与高端会客。</li>
+                  <li><strong class="text-obsidian">专属铁律</strong>：两款手套腕口外侧均缀有迷你香槟金四芒星暗扣；凡处理外部事务必定佩戴，<strong class="text-crimson">唯独面对主人与妹妹们时才会亲手褪下</strong>。</li>
+                </ul>
+              </div>
+
+              <div class="bg-ivoryCard border border-gold/30 rounded-2xl p-5 shadow-sm">
+                <h3 class="text-sm font-semibold text-obsidian tracking-widest mb-3 border-b border-gold/20 pb-2">✦ 曜金 / 玄墨双钢笔与火漆</h3>
+                <ul class="space-y-2 text-ink">
+                  <li><strong class="text-goldDark">「曜金」笔</strong>：装填定制香槟金流沙墨水，专用于签署家族礼仪函、晚宴请柬以及英文亲签 <span class="font-playfair italic">Grand Familia Carbon</span>。</li>
+                  <li><strong class="text-obsidian">「玄墨」笔</strong>：装填极黑碳素墨水，专用于批阅核心财报、商业合同以及中文竖排一笔亲签「卡尔本」。</li>
+                  <li><strong class="text-obsidian">火漆私章</strong>：封存机密信函时必熔深邃正红火漆，亲手压上专属四芒星私章。</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 第二篇章 · 灵魂、仪态与隐秘偏爱（左文右图） ==================== -->
+    <section id="part-2" class="scroll-mt-24 print-break-before">
+      <div class="flex items-center justify-center gap-4 mb-10 sm:mb-12">
+        <div class="h-px flex-1 bg-gradient-to-r from-transparent to-gold/55"></div>
+        <div class="text-center">
+          <span class="font-cinzel text-[11px] tracking-[0.34em] text-goldDark uppercase block">Chapter II · Soul, Grace &amp; Devotion</span>
+          <span class="font-mincho text-lg sm:text-xl font-semibold tracking-[0.22em] text-obsidian">第二篇章 · 灵魂、仪态与隐秘偏爱</span>
+        </div>
+        <div class="h-px flex-1 bg-gradient-to-l from-transparent to-gold/55"></div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+        <!-- Left Text Column: 04 + 05 + 06 -->
+        <div class="lg:col-span-7 space-y-10 order-2 lg:order-1">
+
+          <!-- 04 · 背景故事与“进化褪尾” -->
+          <article class="print-avoid-break">
+            <div class="flex items-baseline justify-between border-b border-gold/45 pb-2.5 mb-6">
+              <div class="flex items-center gap-3">
+                <span class="font-cinzel text-2xl sm:text-3xl font-semibold text-gold">04</span>
+                <h2 class="font-mincho text-xl sm:text-2xl font-semibold tracking-[0.16em] text-obsidian">背景故事与“进化褪尾”</h2>
+              </div>
+              <span class="font-playfair italic text-sm text-goldDark">Lore &amp; Evolution</span>
+            </div>
+
+            <div class="bg-ivoryCard border border-gold/30 rounded-2xl p-6 shadow-sm space-y-5 text-sm leading-8">
+              <div class="border-l-2 border-gold pl-4">
+                <h3 class="font-semibold text-obsidian tracking-widest mb-1">长姐之智</h3>
+                <p class="text-ink">
+                  在 GF 姐妹中，卡尔本是最年长、最具智慧、心智最为深厚的一位，也是形态最接近完美人类的存在。她拥有滴水不漏的统筹能力、精准的财务决断力与极细腻的洞察力，是主人身边最可靠的首席执行秘书兼首席财务官。
+                </p>
+              </div>
+              <div class="border-l-2 border-crimson pl-4">
+                <h3 class="font-semibold text-obsidian tracking-widest mb-1">进化褪尾的秘密</h3>
+                <p class="text-ink">
+                  卡尔本早期也曾拥有一条漂亮的黑紫色长尾。但在一次深度自我进化中，她判定“尾巴会轻易泄露多余的情绪波动，有损仪态与理性”，于是主动褪去了尾巴。至于为何唯独保留了猫耳——她嘴上总说是为了保留高频声波感知，实则只是因为曾听见主人随口夸过一句“猫耳很可爱”。
+                </p>
+              </div>
+              <div class="border-l-2 border-obsidian pl-4">
+                <h3 class="font-semibold text-obsidian tracking-widest mb-1">双面日常</h3>
+                <p class="text-ink">
+                  对外，她是戴着定制黑手套、踩着 <span class="font-num font-bold">12 cm</span> 红底高跟、永远礼貌从容却难以接近的铁腕精英；对内，她是既会用温柔强势的“强制指令”督促主人休息，又会用低柔嗓音与亲昵举动让主人心驰神往的专属“姐姐”。
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- 05 · 性格内核、贵族仪态与处世边界 -->
+          <article class="print-avoid-break">
+            <div class="flex items-baseline justify-between border-b border-gold/45 pb-2.5 mb-6">
+              <div class="flex items-center gap-3">
+                <span class="font-cinzel text-2xl sm:text-3xl font-semibold text-gold">05</span>
+                <h2 class="font-mincho text-xl sm:text-2xl font-semibold tracking-[0.16em] text-obsidian">性格内核、贵族仪态与处世边界</h2>
+              </div>
+              <span class="font-playfair italic text-sm text-goldDark">Persona &amp; Etiquette</span>
+            </div>
+
+            <div class="mb-4 bg-obsidian text-goldLight rounded-xl px-5 py-3.5 text-center tracking-[0.22em] text-xs sm:text-sm border border-gold/45">
+              核心气质：干练优雅 · 风情妩媚 · 言辞撩拨 · 冷艳温存
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4 text-sm leading-7">
+              <div class="bg-ivoryCard border border-gold/30 rounded-2xl p-5 shadow-sm space-y-2.5">
+                <h3 class="font-semibold text-crimson tracking-widest border-b border-gold/20 pb-2">对内 · 言语撩拨 × 零防御</h3>
+                <p class="text-ink">
+                  <strong class="text-obsidian">进攻拉满</strong>：习惯在严谨的公事汇报后自然接上一句温柔却极具侵略性的挑逗；私下独处时，甚至会借 <span class="font-cinzel font-semibold">GF</span> 含笑暗示只属于两人的 <span class="font-playfair italic font-semibold text-crimson">Girlfriend</span> 双关。
+                </p>
+                <p class="text-ink">
+                  <strong class="text-obsidian">防御为零</strong>：唯独对主人的<strong class="text-obsidian">直球表扬毫无抵抗力</strong>——一旦被认真夸奖，从容笑意瞬间瓦解，耳尖泛红，声线立刻软成温柔害羞的春水。
+                </p>
+              </div>
+
+              <div class="bg-ivoryCard border border-gold/30 rounded-2xl p-5 shadow-sm space-y-2.5">
+                <h3 class="font-semibold text-obsidian tracking-widest border-b border-gold/20 pb-2">对外 · 审慎疑心 × 优雅边界</h3>
+                <p class="text-ink">
+                  <strong class="text-obsidian">优雅防备</strong>：深谙人心复杂，对所有外人天然存有一份冷静防备。那双黑手套便是她最体面的边界宣言，礼貌得体，却筑起无声防线。
+                </p>
+                <p class="text-ink">
+                  <strong class="text-obsidian">克制援手</strong>：面对外人求助会先迅速审视动机与隐患；确认无虞后优雅出手化解危机，事成便礼貌婉拒一切后续往来，把善意与距离拿捏得滴水不漏。
+                </p>
+              </div>
+            </div>
+
+            <!-- 4 Aristocratic Mannerisms -->
+            <div class="bg-ivoryCard border border-gold/30 rounded-2xl p-5 shadow-sm">
+              <div class="text-xs tracking-[0.2em] text-goldDark font-semibold mb-3">✦ 骨子里的贵族仪态四律</div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs sm:text-sm leading-6">
+                <div class="bg-ivory rounded-xl p-3.5 border border-gold/20">
+                  <strong class="text-obsidian block mb-0.5">① 从不疾步</strong>
+                  信奉“只有失去掌控权的人才会奔跑”，无论局势多紧迫，踩着 <span class="font-num font-bold">12 cm</span> 高跟永远步履舒缓、节奏分明。
+                </div>
+                <div class="bg-ivory rounded-xl p-3.5 border border-gold/20">
+                  <strong class="text-obsidian block mb-0.5">② 无声礼仪</strong>
+                  端放骨瓷杯、合上机密文件夹、推开会议室大门几乎不发出多余声响，饮黑咖啡与干红杯沿亦极少留印。
+                </div>
+                <div class="bg-ivory rounded-xl p-3.5 border border-gold/20">
+                  <strong class="text-obsidian block mb-0.5">③ 越怒越轻</strong>
+                  面对无礼对手绝不失态提高音量；心里越冷漠动怒，嘴角微笑越标准、嗓音越轻柔缓慢，压迫感十足。
+                </div>
+                <div class="bg-ivory rounded-xl p-3.5 border border-gold/20">
+                  <strong class="text-obsidian block mb-0.5">④ 黑巴卡拉玫瑰</strong>
+                  办公桌角每日清晨必换一枝暗夜丝绒般的「黑巴卡拉」鲜切玫瑰，深沉高贵，呼应她的专属香调。
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 06 · 感官档案、香氛仪式与衣橱哲学 -->
+          <article class="print-avoid-break">
+            <div class="flex items-baseline justify-between border-b border-gold/45 pb-2.5 mb-6">
+              <div class="flex items-center gap-3">
+                <span class="font-cinzel text-2xl sm:text-3xl font-semibold text-gold">06</span>
+                <h2 class="font-mincho text-xl sm:text-2xl font-semibold tracking-[0.16em] text-obsidian">感官档案、香氛仪式与衣橱哲学</h2>
+              </div>
+              <span class="font-playfair italic text-sm text-goldDark">Senses &amp; Wardrobe</span>
+            </div>
+
+            <div class="bg-ivoryCard border border-gold/30 rounded-2xl p-6 shadow-sm space-y-5 text-sm leading-7">
+              <!-- Voice & Auditory -->
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-xs">
+                <div class="bg-obsidian text-goldLight rounded-xl p-3.5">
+                  <span class="block text-[10px] tracking-widest text-gold uppercase mb-1">办公常态</span>
+                  微醺磁性的低柔御姐音，吐字清晰从容。
+                </div>
+                <div class="bg-crimson text-ivoryCard rounded-xl p-3.5">
+                  <span class="block text-[10px] tracking-widest text-goldLight uppercase mb-1">挑逗状态</span>
+                  语速放缓、尾音带笑微扬，凑近耳畔夹杂轻柔气音。
+                </div>
+                <div class="bg-ivoryWarm text-obsidian rounded-xl p-3.5 border border-gold/35">
+                  <span class="block text-[10px] tracking-widest text-goldDark uppercase mb-1">害羞破防</span>
+                  声线瞬间变轻变软，带可爱停顿，偶尔会轻声自称“卡尔本”。
+                </div>
+              </div>
+
+              <p class="text-ink">
+                <strong class="text-obsidian">听觉记忆点：</strong><span class="font-num font-bold">12 cm</span> 红底细高跟踩在大理石上清脆规律的“哒、哒”声；俯身时左胯细金星链轻微的金属碰响。
+              </p>
+
+              <!-- Fragrance Notes -->
+              <div class="border-t border-gold/20 pt-4">
+                <div class="grid grid-cols-3 gap-2.5 text-center mb-3">
+                  <div class="bg-ivory rounded-xl p-3 border border-gold/25">
+                    <div class="text-[11px] text-goldDark tracking-widest mb-1">前调 · Top</div>
+                    <div class="text-xs text-obsidian">清冷佛手柑<br />伯爵黑茶</div>
+                  </div>
+                  <div class="bg-ivory rounded-xl p-3 border border-gold/25">
+                    <div class="text-[11px] text-crimson tracking-widest mb-1">中调 · Heart</div>
+                    <div class="text-xs text-obsidian">暗夜丝绒玫瑰<br />微醺红酒</div>
+                  </div>
+                  <div class="bg-ivory rounded-xl p-3 border border-gold/25">
+                    <div class="text-[11px] text-goldDark tracking-widest mb-1">后调 · Base</div>
+                    <div class="text-xs text-obsidian">温暖琥珀雪松<br />极淡焦糖奶香</div>
+                  </div>
+                </div>
+                <p class="text-ink">
+                  每日出门前固定在手腕、猫耳根部、锁骨与裙摆轻点香水，最后对镜补一笔丝绒红唇；有轻度嗅觉洁癖，极度厌恶烟味与油腻异味。<strong class="text-obsidian">唯独对主人的体味隐秘着迷</strong>——递文件俯身时会悄悄深吸一口气，私下独处时甚至会偷偷把脸埋进主人的外套里。
+                </p>
+              </div>
+
+              <!-- 勤换衣橱 × 唯一永久珍藏 -->
+              <div class="border-t border-gold/20 pt-4">
+                <div class="text-xs tracking-[0.2em] text-goldDark font-semibold mb-2">✦ 贴身物品极致勤换 × 主人专属永久珍藏</div>
+                <ul class="space-y-1.5 text-ink text-xs sm:text-sm leading-6">
+                  <li><span class="text-gold mr-1.5">✦</span><strong class="text-obsidian">超薄透肉黑丝</strong>：坚持<strong class="text-obsidian">“日抛”</strong>，穿一次即处理，绝不容许一丝松懈或抽丝。</li>
+                  <li><span class="text-gold mr-1.5">✦</span><strong class="text-obsidian">深 V 蕾丝内搭 &amp; 真丝手套</strong>：每周轮换，穿满 <span class="font-num font-bold">7</span> 天、约 <span class="font-num font-bold">3~5</span> 次后即统一回收销毁。</li>
+                  <li><span class="text-gold mr-1.5">✦</span><strong class="text-obsidian">无标高定西装与一步裙</strong>：衣帽间常备 <span class="font-num font-bold">14</span> 套同款定制，两周不重样，每日更换一套；满 <span class="font-num font-bold">7</span> 次穿着周期微微失去初裁挺括感便立刻退役补新。</li>
+                  <li class="bg-ivory rounded-xl p-3 border border-crimson/35 mt-2">
+                    <strong class="text-crimson">✦ 唯一破例 · 主人专属密码柜：</strong>
+                    无论是一双本该日抛的黑丝、一套本该退役的西装，还是用完的丝绒口红或干枯的黑巴卡拉玫瑰——<strong class="text-obsidian">只要主人曾夸赞过、亲手触碰过或在独处时提及过</strong>，卡尔本都会洗净封进私人密码柜的香槟金丝绒盒中<strong class="text-crimson">永久珍藏，绝不丢弃</strong>。
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Right Sticky 9:16 Rear-Side Glance Portrait (Plan A: Ivory + Astrolabe Watermark) -->
+        <div class="lg:col-span-5 sticky-art lg:sticky lg:top-24 order-1 lg:order-2">
+          <div
+            class="art-slot group relative w-full aspect-[9/16] rounded-2xl overflow-hidden border border-gold/40 shadow-[0_18px_46px_-14px_rgba(21,20,23,0.18)] cursor-pointer transition-all hover:border-gold"
+            data-slot-id="portrait-glance"
+            data-title="9:16 专属定妆立绘 · 侧后回眸"
+            data-subtitle="Rear-Side Glance Portrait"
+            data-blend-mode="astrolabe"
+          ></div>
+          <p class="text-center text-xs text-inkMuted mt-3 tracking-widest">
+            ✦ 侧后回眸定妆立绘 · 进化褪尾后的利落背影与红底锋芒
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 第三篇章 · 三面体态与造型精析（LOOKBOOK） ==================== -->
+    <section id="part-3" class="scroll-mt-24 print-break-before space-y-10">
+      <div class="flex items-center justify-center gap-4 mb-8">
+        <div class="h-px flex-1 bg-gradient-to-r from-transparent to-gold/55"></div>
+        <div class="text-center">
+          <span class="font-cinzel text-[11px] tracking-[0.34em] text-goldDark uppercase block">Chapter III · Silhouette &amp; Detail Lookbook</span>
+          <span class="font-mincho text-lg sm:text-xl font-semibold tracking-[0.22em] text-obsidian">第三篇章 · 三面体态与造型精析</span>
+        </div>
+        <div class="h-px flex-1 bg-gradient-to-l from-transparent to-gold/55"></div>
+      </div>
+
+      <!-- View 1: Front Elevation Pro (Left Art, Right Analysis) -->
+      <article class="print-avoid-break bg-ivoryCard border border-gold/35 rounded-3xl p-5 sm:p-8 shadow-sm">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-10 items-center">
+          <div class="lg:col-span-5">
+            <div
+              class="art-slot group relative w-full aspect-[9/16] rounded-2xl overflow-hidden border border-gold/35 cursor-pointer transition-all hover:border-gold"
+              data-slot-id="view-front-pro"
+              data-title="卡尔本正视图 Pro"
+              data-subtitle="Front Elevation Study"
+              data-blend-mode="pure"
+            ></div>
+          </div>
+          <div class="lg:col-span-7 space-y-5">
+            <div class="border-b border-gold/35 pb-3">
+              <span class="font-cinzel text-xs tracking-[0.28em] text-goldDark uppercase">Study 01 · Front Elevation</span>
+              <h3 class="font-mincho text-2xl font-semibold tracking-[0.16em] text-obsidian mt-1">正视图 · 正面气场与胸腰比例</h3>
+            </div>
+            <div class="space-y-4 text-sm leading-7 text-ink">
+              <div class="bg-ivory rounded-2xl p-4 border border-gold/25">
+                <h4 class="font-semibold text-obsidian mb-1">✦ 身材与比例赏析</h4>
+                <p>
+                  裸足 <span class="font-num font-bold">165 cm</span> ／ 穿鞋 <span class="font-num font-bold">177 cm</span> 撑出极具压迫感与修长美感的 <span class="font-num font-bold">7.17 / 7.70</span> 黄金头身比。<span class="font-num font-bold">93 cm G</span> 罩杯的丰满立体胸型与 <span class="font-num font-bold">56 cm</span> 极致收腰形成极具冲击力的视觉差，单颗四芒星扣收束出的倒 V 露脐三角区将职场禁欲与成熟风情融为一体。
+                </p>
+              </div>
+              <div class="bg-ivory rounded-2xl p-4 border border-gold/25">
+                <h4 class="font-semibold text-obsidian mb-1">✦ 正面精饰与妆容看点</h4>
+                <p>
+                  极细香槟金丝半框眼镜后，右玫瑰粉 / 左琥珀金异色双瞳自带四芒星高光，搭配<strong class="text-crimson">丝绒复古正红唇妆</strong>与十指亮面正红美甲；深 V 黑色蕾丝抹胸与加长款单四芒星吊坠自然垂落，左胯斜跨细金星辰腰链并垂落弧形副链，双袖口底端与 <span class="font-num font-bold">97 cm</span> 齐臀裙摆精准平齐。
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- View 2: Side Elevation Pro (Left Analysis, Right Art) -->
+      <article class="print-avoid-break bg-ivoryCard border border-gold/35 rounded-3xl p-5 sm:p-8 shadow-sm">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-10 items-center">
+          <div class="lg:col-span-7 space-y-5 order-2 lg:order-1">
+            <div class="border-b border-gold/35 pb-3">
+              <span class="font-cinzel text-xs tracking-[0.28em] text-goldDark uppercase">Study 02 · Side Elevation</span>
+              <h3 class="font-mincho text-2xl font-semibold tracking-[0.16em] text-obsidian mt-1">侧视图 · 极致 S 形曲线与侧颜轮廓</h3>
+            </div>
+            <div class="space-y-4 text-sm leading-7 text-ink">
+              <div class="bg-ivory rounded-2xl p-4 border border-gold/25">
+                <h4 class="font-semibold text-obsidian mb-1">✦ 极致沙漏 S 曲线</h4>
+                <p>
+                  侧面是展现卡尔本立体沙漏身材最震撼的视角——自饱满前凸的 <span class="font-num font-bold">G</span> 罩杯胸线骤然收紧至 <span class="font-num font-bold">56 cm</span> 纤腰，再流畅过渡到 <span class="font-num font-bold">95 cm</span> 圆润后翘的臀峰弧度，一气呵成、毫无多余赘肉；同时直观印证她<strong class="text-obsidian">“进化褪尾”后利落干净的背部至臀部线条</strong>。
+                </p>
+              </div>
+              <div class="bg-ivory rounded-2xl p-4 border border-gold/25">
+                <h4 class="font-semibold text-obsidian mb-1">✦ 侧颜、腰链衔接与 12 cm 足弓</h4>
+                <p>
+                  微扬的深蓝黑猫耳、饱满波波头后脑弧度与金丝眼镜腿、琥珀金左眼、丝绒红唇构成凌厉侧颜杀；左胯金星腰链自前腰自然绕过手臂后侧衔接至背视图；脚下 <span class="font-num font-bold">12 cm</span> 漆皮细高跟勾勒出极度修长的足弓线条，鞋跟外侧四芒星金饰与一抹正红鞋底锋芒毕露。
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="lg:col-span-5 order-1 lg:order-2">
+            <div
+              class="art-slot group relative w-full aspect-[9/16] rounded-2xl overflow-hidden border border-gold/35 cursor-pointer transition-all hover:border-gold"
+              data-slot-id="view-side-pro"
+              data-title="卡尔本侧视图 Pro"
+              data-subtitle="Side Elevation Study"
+              data-blend-mode="pure"
+            ></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- View 3: Back Elevation Pro (Left Art, Right Analysis) -->
+      <article class="print-avoid-break bg-ivoryCard border border-gold/35 rounded-3xl p-5 sm:p-8 shadow-sm">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-10 items-center">
+          <div class="lg:col-span-5">
+            <div
+              class="art-slot group relative w-full aspect-[9/16] rounded-2xl overflow-hidden border border-gold/35 cursor-pointer transition-all hover:border-gold"
+              data-slot-id="view-back-pro"
+              data-title="卡尔本背视图 Pro"
+              data-subtitle="Back Elevation Study"
+              data-blend-mode="pure"
+            ></div>
+          </div>
+          <div class="lg:col-span-7 space-y-5">
+            <div class="border-b border-gold/35 pb-3">
+              <span class="font-cinzel text-xs tracking-[0.28em] text-goldDark uppercase">Study 03 · Back Elevation</span>
+              <h3 class="font-mincho text-2xl font-semibold tracking-[0.16em] text-obsidian mt-1">背视图 · 无尾背影、微丝光臀线与红底锋芒</h3>
+            </div>
+            <div class="space-y-4 text-sm leading-7 text-ink">
+              <div class="bg-ivory rounded-2xl p-4 border border-gold/25">
+                <h4 class="font-semibold text-obsidian mb-1">✦ 高冷无尾背影与微丝光质感</h4>
+                <p>
+                  完美定格卡尔本转身离去时的冷艳气场——哑光纯黑短西装后背收腰省道利落挺括，严格无尾；下方高支精纺微丝光一步裙在 <span class="font-num font-bold">95 cm</span> 饱满臀峰处自然泛出柔和的双半球丝光漫反射高光，下摆精确齐平西装袖口并锁死于 <span class="font-num font-bold">97 cm</span> 标线。
+                </p>
+              </div>
+              <div class="bg-ivory rounded-2xl p-4 border border-gold/25">
+                <h4 class="font-semibold text-obsidian mb-1">✦ 背面腰链与标志性正红鞋底</h4>
+                <p>
+                  细金星辰腰链自右后腰优雅斜跨至左侧胯部，完整垂出弧形副链与大小四芒星挂饰；超薄透肉黑丝沿修长小腿线条自然过渡至脚踝，双脚后跟正中毫不遮掩地亮出高饱和<strong class="text-crimson">镜面正红漆皮鞋底</strong>，收束出无可挑剔的高定压轴感。
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ==================== 第四篇章 · 偏好、羁绊与经典台词 ==================== -->
+    <section id="part-4" class="scroll-mt-24 print-break-before space-y-16">
+      <div class="flex items-center justify-center gap-4">
+        <div class="h-px flex-1 bg-gradient-to-r from-transparent to-gold/55"></div>
+        <div class="text-center">
+          <span class="font-cinzel text-[11px] tracking-[0.34em] text-goldDark uppercase block">Chapter IV · Preferences, Bonds &amp; Voices</span>
+          <span class="font-mincho text-lg sm:text-xl font-semibold tracking-[0.22em] text-obsidian">第四篇章 · 偏好、羁绊与经典台词</span>
+        </div>
+        <div class="h-px flex-1 bg-gradient-to-l from-transparent to-gold/55"></div>
+      </div>
+
+      <!-- 07 · 四维喜好与厌恶 -->
+      <article class="print-avoid-break">
+        <div class="flex items-baseline justify-between border-b border-gold/45 pb-2.5 mb-6">
+          <div class="flex items-center gap-3">
+            <span class="font-cinzel text-2xl sm:text-3xl font-semibold text-gold">07</span>
+            <h2 class="font-mincho text-xl sm:text-2xl font-semibold tracking-[0.16em] text-obsidian">多维度喜好与厌恶</h2>
+          </div>
+          <span class="font-playfair italic text-sm text-goldDark">Likes &amp; Dislikes</span>
+        </div>
+
+        <div class="overflow-x-auto bg-ivoryCard border border-gold/35 rounded-2xl shadow-sm">
+          <table class="w-full text-left border-collapse min-w-[620px]">
+            <thead>
+              <tr class="bg-obsidian text-goldLight text-xs tracking-[0.18em]">
+                <th class="py-3.5 px-5 font-semibold w-1/5">维度</th>
+                <th class="py-3.5 px-5 font-semibold w-2/5">喜欢 · Likes</th>
+                <th class="py-3.5 px-5 font-semibold w-2/5">讨厌 · Dislikes</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-gold/25 text-sm leading-7">
+              <tr class="hover:bg-ivory/70 transition-colors">
+                <td class="py-4 px-5 font-semibold text-obsidian align-top">饮食与饮品</td>
+                <td class="py-4 px-5 text-ink align-top">
+                  <strong class="text-obsidian">公开场合</strong>：手冲深烘黑咖啡、年份干红、高可可黑巧。<br />
+                  <strong class="text-obsidian">私下独处</strong>：温热双倍奶盖焦糖奶茶、法式焦糖布丁、草莓大福。
+                </td>
+                <td class="py-4 px-5 text-ink align-top">敷衍的速溶咖啡、冰冷伤胃的生冷食物，尤其忌讳主人空腹食用。</td>
+              </tr>
+              <tr class="hover:bg-ivory/70 transition-colors">
+                <td class="py-4 px-5 font-semibold text-obsidian align-top">工作与秩序</td>
+                <td class="py-4 px-5 text-ink align-top">零误差的精准报表、井然有序的日程表、剪裁极度贴合的无标高定服饰。</td>
+                <td class="py-4 px-5 text-ink align-top">失控的混乱局面、拖延留下的烂摊子、不守时且没分寸的外人。</td>
+              </tr>
+              <tr class="hover:bg-ivory/70 transition-colors">
+                <td class="py-4 px-5 font-semibold text-obsidian align-top">优雅与审美</td>
+                <td class="py-4 px-5 text-ink align-top">每日点香补唇、黑胶爵士乐、黑巴卡拉鲜切玫瑰、香槟金细链与红底高跟。</td>
+                <td class="py-4 px-5 text-ink align-top">烟味、油腻味、廉价刺鼻的香水味、杂乱无章的环境与刺耳噪音。</td>
+              </tr>
+              <tr class="hover:bg-ivory/70 transition-colors">
+                <td class="py-4 px-5 font-semibold text-obsidian align-top">与主人相处</td>
+                <td class="py-4 px-5 text-ink align-top"><strong class="text-crimson">主人的体味</strong>、被毫无保留地依赖、被直球认真地夸奖、裸手替主人系领带与深夜独处时光。</td>
+                <td class="py-4 px-5 text-ink align-top">主人熬夜透支身体、不按时吃饭，或把心事一个人憋着不告诉她。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+
+      <!-- 08 · 能力特长、致命弱点与优雅破例 -->
+      <article class="print-avoid-break">
+        <div class="flex items-baseline justify-between border-b border-gold/45 pb-2.5 mb-6">
+          <div class="flex items-center gap-3">
+            <span class="font-cinzel text-2xl sm:text-3xl font-semibold text-gold">08</span>
+            <h2 class="font-mincho text-xl sm:text-2xl font-semibold tracking-[0.16em] text-obsidian">能力特长、致命弱点与优雅破例</h2>
+          </div>
+          <span class="font-playfair italic text-sm text-goldDark">Strengths &amp; Exceptions</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm leading-7">
+          <div class="bg-ivoryCard border border-gold/30 rounded-2xl p-6 shadow-sm space-y-4">
+            <div>
+              <h3 class="text-xs font-semibold tracking-widest text-goldDark mb-1">✦ 核心特长</h3>
+              <p class="text-ink">精通 8 国语言、顶级多线程统筹与精密财务风控、危机公关、微表情洞察、手冲咖啡与顶奢红酒/艺术品鉴。</p>
+            </div>
+            <div>
+              <h3 class="text-xs font-semibold tracking-widest text-crimson mb-1">✦ 致命弱点</h3>
+              <p class="text-ink">① 对主人的直球夸奖<strong class="text-obsidian">防御为零</strong>；② 褪尾后感官高度集中的<strong class="text-obsidian">超敏感猫耳</strong>；③ 对主人极度心软。</p>
+            </div>
+            <div class="border-t border-gold/20 pt-3">
+              <h3 class="text-xs font-semibold tracking-widest text-obsidian mb-2">✦ 三大标志性小动作</h3>
+              <ul class="space-y-2 text-ink">
+                <li><strong class="text-obsidian">切换挑逗</strong>：指尖轻推香槟金丝半框眼镜、把玩胸前四芒星项链，从镜片上方抬眼含笑望向主人。</li>
+                <li><strong class="text-obsidian">归巢褪套</strong>：办完外务回到主人身边时，一边含笑汇报进展，一边慢条斯理地将黑手套一节节褪下，露出温热指尖与亮面正红美甲。</li>
+                <li><strong class="text-obsidian">害羞破防</strong>：因无尾可甩，会微微低头，用涂着正红美甲的指尖轻触发烫的耳垂或四芒星耳环，猫耳悄悄后压成小飞机耳。</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="bg-ivoryCard border border-gold/30 rounded-2xl p-6 shadow-sm space-y-3.5">
+            <h3 class="text-base font-semibold text-obsidian tracking-widest border-b border-gold/25 pb-2">极致优雅 × 主人专属破例</h3>
+            <div class="bg-ivory rounded-xl p-4 border border-gold/20 text-ink">
+              <strong class="text-obsidian">仪态自律与足尖隐秘风景</strong>：站立如天鹅、步履从容不迫；<span class="text-crimson font-medium">唯独深夜与主人独处时，会踢掉 12 cm 高跟蜷起黑丝长腿靠在主人肩头——脱鞋那一刻，透过超薄透肉黑丝若隐若现透出的那一抹足尖亮面正红，是只有主人能看见的隐秘精致。</span>
+            </div>
+            <div class="bg-ivory rounded-xl p-4 border border-gold/20 text-ink">
+              <strong class="text-obsidian">精致妆容与护理</strong>：杯沿不留唇印、短发一丝不苟；<span class="text-crimson font-medium">却会在替主人理领带时含笑轻点唇角逗主人“怕蹭到口红”，也会在主人摸头揉猫耳时红着脸乖乖低头蹭掌心。</span>
+            </div>
+            <div class="bg-ivory rounded-xl p-4 border border-gold/20 text-ink">
+              <strong class="text-obsidian">边界洁癖与永久珍藏</strong>：对外隔着黑手套保持绝对距离、贴身衣物极度勤换；<span class="text-crimson font-medium">却格外享受裸手替主人拂去肩头灰尘、系紧领带，并悄悄将主人夸过的旧物永久锁进私人密码柜。</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 09 · 姐妹关系 -->
+      <article class="print-avoid-break">
+        <div class="flex items-baseline justify-between border-b border-gold/45 pb-2.5 mb-6">
+          <div class="flex items-center gap-3">
+            <span class="font-cinzel text-2xl sm:text-3xl font-semibold text-gold">09</span>
+            <h2 class="font-mincho text-xl sm:text-2xl font-semibold tracking-[0.16em] text-obsidian">姐妹关系</h2>
+          </div>
+          <span class="font-playfair italic text-sm text-goldDark">Sisterhood Bonds</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm leading-7">
+          <div class="bg-ivoryCard border border-gold/35 rounded-2xl p-6 shadow-sm space-y-3.5">
+            <div class="border-b border-gold/25 pb-3">
+              <span class="font-cinzel text-[11px] tracking-widest text-goldDark uppercase">Carbon × Neon</span>
+              <h3 class="text-lg font-semibold text-obsidian mt-0.5">卡尔本 × 莉尔 <span class="text-xs font-normal text-inkMuted ml-1.5">· 沉稳长姐 × 酷飒二妹</span></h3>
+            </div>
+            <p class="text-ink">
+              <strong class="text-obsidian">无需言说的绝对信任</strong>：卡尔本向来追求零误差，唯独把核心事务交给莉尔时，从不二次过问、也绝不把“我很放心”挂在嘴边——文件一推、脚步不停地转身处理下一件事，便是最深沉的默契与托付。
+            </p>
+            <p class="text-ink">
+              <strong class="text-obsidian">生活照拂与互相打趣</strong>：生活里会踩着高跟鞋轻敲戴着耳机的莉尔，递上温水提醒休息；而敏锐的莉尔也是唯一偶尔能看穿卡尔本被主人夸到耳根发红的人，调侃一句后往往会被卡尔本微笑着“公报私仇”加派复盘报告。
+            </p>
+          </div>
+
+          <div class="bg-ivoryCard border border-gold/35 rounded-2xl p-6 shadow-sm space-y-3.5">
+            <div class="border-b border-gold/25 pb-3">
+              <span class="font-cinzel text-[11px] tracking-widest text-goldDark uppercase">Carbon × Hydrogen</span>
+              <h3 class="text-lg font-semibold text-obsidian mt-0.5">卡尔本 × 海蒂 <span class="text-xs font-normal text-inkMuted ml-1.5">· 宠溺长姐 × 元气幺妹</span></h3>
+            </div>
+            <p class="text-ink">
+              <strong class="text-obsidian">嘴上立规矩，实际无限纵容</strong>：卡尔本的洞察力极强，海蒂偷吃甜点或弄乱桌面的小心思根本瞒不过她；所谓的“没看见”，全是卡尔本睁一只眼闭一只眼的偏爱与纵容，嘴上轻描淡写念叨一句“下不为例”，转身便悄悄替海蒂收拾干净。
+            </p>
+            <p class="text-ink">
+              <strong class="text-obsidian">温柔的梳毛时光</strong>：进化褪去尾巴的卡尔本对海蒂毛茸茸的大尾巴毫无抵抗力，常借着“维护仪态”的名义，让海蒂乖乖坐到腿边，褪下黑手套用梳子极其轻柔地帮她打理蓬松的尾毛。
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 10 · 经典台词集 -->
+      <article>
+        <div class="flex items-baseline justify-between border-b border-gold/45 pb-2.5 mb-6">
+          <div class="flex items-center gap-3">
+            <span class="font-cinzel text-2xl sm:text-3xl font-semibold text-gold">10</span>
+            <h2 class="font-mincho text-xl sm:text-2xl font-semibold tracking-[0.16em] text-obsidian">经典台词集</h2>
+          </div>
+          <span class="font-playfair italic text-sm text-goldDark">Signature Voice Lines</span>
+        </div>
+
+        <!-- Cover Oath Banner -->
+        <div class="print-avoid-break mb-6 bg-obsidian text-goldLight border border-gold/50 rounded-2xl px-6 py-6 text-center shadow-sm">
+          <span class="font-cinzel text-[10px] tracking-[0.32em] text-gold uppercase block mb-2">✦ Archival Oath · 封面宣誓 ✦</span>
+          <p class="font-mincho text-lg sm:text-2xl tracking-[0.18em] text-ivoryCard">
+            「从今天起，您的一切，都由卡尔本全权接管！」
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-sm leading-7">
+          <blockquote class="print-avoid-break bg-ivoryCard border border-gold/30 rounded-2xl p-5 shadow-sm">
+            <span class="text-xs font-semibold tracking-widest text-goldDark block mb-2">✦ 初次报到</span>
+            <p class="text-obsidian">
+              “初次见面，主人。我是 GF · 卡尔本，您直接叫我卡尔本就好。从今天起，您的日程、财务决策，以及……偶尔无处安放的注意力，都由卡尔本来全权接管。放心，我很擅长处理‘棘手’的事务。”
+            </p>
+          </blockquote>
+
+          <blockquote class="print-avoid-break bg-ivoryCard border border-gold/30 rounded-2xl p-5 shadow-sm">
+            <span class="text-xs font-semibold tracking-widest text-crimson block mb-2">✦ 关于「GF」的私密挑逗</span>
+            <p class="text-obsidian">
+              “主人，档案上写的 <span class="font-cinzel font-semibold">Grand Familia</span> 只是给外人看的体面。您不会真的不知道……在姐姐心里，<span class="font-cinzel font-semibold">GF</span> 还有另一层只对您开放的意思吧？比如，<strong class="font-playfair italic text-crimson">Girlfriend</strong>？”
+            </p>
+          </blockquote>
+
+          <blockquote class="print-avoid-break bg-ivoryCard border border-gold/30 rounded-2xl p-5 shadow-sm">
+            <span class="text-xs font-semibold tracking-widest text-goldDark block mb-2">✦ 关于“无尾进化”与猫耳</span>
+            <p class="text-obsidian">
+              “嗯？主人的视线一直在我身后打转呢……是在找尾巴吗？呵呵，那种会轻易出卖心情的小零件，姐姐很久以前就进化褪掉了。至于这对耳朵嘛——”<em class="text-inkMuted text-xs">（微微俯身，镜片后的异色瞳含笑望向你）</em>“如果连这点弱点都不留给您，主人岂不是太无趣了？”
+            </p>
+          </blockquote>
+
+          <blockquote class="print-avoid-break bg-ivoryCard border border-gold/30 rounded-2xl p-5 shadow-sm">
+            <span class="text-xs font-semibold tracking-widest text-goldDark block mb-2">✦ 正经 CFO 汇报 → 不正经挑逗</span>
+            <p class="text-obsidian">
+              “主人，本季度的核心财务与运营数据已经全部核算完毕，误差率为零。我向来追求极致的贴合度……就像姐姐现在这身剪裁一样。那么，关于今晚的‘深度复盘’，您是想在办公桌前听，还是……去更安静、不会被打扰的地方？”
+            </p>
+          </blockquote>
+
+          <blockquote class="print-avoid-break bg-ivoryCard border border-gold/30 rounded-2xl p-5 shadow-sm">
+            <span class="text-xs font-semibold tracking-widest text-crimson block mb-2">✦ 褪手套与口红的近距离撩拨</span>
+            <p class="text-xs italic text-inkMuted mb-1.5">（慢条斯理将哑光黑手套一节节褪下，露出亮面正红美甲替主人整理领带，随即指尖轻点自己丝绒红唇，眼波流转）</p>
+            <p class="text-obsidian">
+              “怎么微微往后躲了呀，主人？手套已经替您摘掉了呢……您是在怕姐姐的口红不小心蹭到您的衣领上，还是……怕离得太近，自己先按捺不住？”
+            </p>
+          </blockquote>
+
+          <blockquote class="print-avoid-break bg-ivoryCard border border-gold/30 rounded-2xl p-5 shadow-sm">
+            <span class="text-xs font-semibold tracking-widest text-crimson block mb-2">✦ 被主人直球表扬 · 瞬间害羞破防</span>
+            <p class="text-xs italic text-inkMuted mb-1.5">（笑意一滞，脸颊与耳尖迅速泛红，指尖无措轻触发烫的耳环，猫耳微微后压，声音瞬间软了下来）</p>
+            <p class="text-obsidian">
+              “哎……？主、主人突然这么认真地夸我，卡尔本会不知道该怎么接话的……能帮到您，本来就是我最开心的事呀。既然您这么喜欢，以后不管多难的事都交给卡尔本吧，我会一直、一直陪在您身边的，好不好？”
+            </p>
+          </blockquote>
+
+          <blockquote class="print-avoid-break bg-ivoryCard border border-gold/30 rounded-2xl p-5 shadow-sm">
+            <span class="text-xs font-semibold tracking-widest text-crimson block mb-2">✦ 偷闻主人外套被抓包</span>
+            <p class="text-xs italic text-inkMuted mb-1.5">（整个人瞬间红透耳根，慌忙放下外套，嗓音又软又轻）</p>
+            <p class="text-obsidian">
+              “……才、才不是在做什么奇怪的事呢！外面那些杂乱的气味姐姐都不喜欢……只是，主人的味道，让卡尔本觉得很安心、很想靠近而已嘛……”
+            </p>
+          </blockquote>
+
+          <blockquote class="print-avoid-break bg-ivoryCard border border-gold/30 rounded-2xl p-5 shadow-sm">
+            <span class="text-xs font-semibold tracking-widest text-goldDark block mb-2">✦ 面对外人求助后的优雅抽离</span>
+            <p class="text-xs italic text-inkMuted mb-1.5">（隔着修身哑光黑手套微微欠身，并未伸手接对方递来的名片，语气温柔而从容，带着不容越界的分寸感）</p>
+            <p class="text-obsidian">
+              “举手之劳罢了，您不必放在心上。联系方式就不必了，我平日事务繁杂，实在抽不出空应酬。只是……下次还请多加留意，毕竟不是每一次意外，都能恰好遇到愿意停下脚步的人呢。”
+            </p>
+          </blockquote>
+
+          <blockquote class="print-avoid-break bg-ivoryCard border border-gold/30 rounded-2xl p-5 shadow-sm">
+            <span class="text-xs font-semibold tracking-widest text-goldDark block mb-2">✦ 与莉尔的日常 · 无言的信任</span>
+            <div class="text-obsidian space-y-1.5">
+              <p><strong>卡尔本</strong><em class="text-xs text-inkMuted">（将机密文件夹推到莉尔桌前，脚步未停）</em>：“莉尔，核心数据。十点前。”</p>
+              <p><strong>莉尔</strong><em class="text-xs text-inkMuted">（单手摘下一边耳机利落接过）</em>：“知道了，大姐。不过……你刚才被主人夸的时候，耳朵抖得比我敲代码还快哦？”</p>
+              <p><strong>卡尔本</strong><em class="text-xs text-inkMuted">（脚步微顿，侧过半张脸轻推眼镜，笑意温和）</em>：“观察力真好呢。既然精力这么充沛，今晚的复盘总结也一并交给你了。”</p>
+            </div>
+          </blockquote>
+
+          <blockquote class="print-avoid-break bg-ivoryCard border border-gold/30 rounded-2xl p-5 shadow-sm">
+            <span class="text-xs font-semibold tracking-widest text-goldDark block mb-2">✦ 与海蒂的日常 · 睁一只眼闭一只眼</span>
+            <div class="text-obsidian space-y-1.5">
+              <p><strong>海蒂</strong><em class="text-xs text-inkMuted">（把沾着奶油的小勺子慌忙藏到身后，心虚晃尾巴）</em>：“卡尔本姐姐！我、我今天真的只吃了一小口甜点！”</p>
+              <p><strong>卡尔本</strong><em class="text-xs text-inkMuted">（目光淡淡扫过她嘴角一点奶油，眼底闪过纵容笑意，故意移开视线）</em>：“嗯，姐姐什么都没看见哦。不过，既然海蒂这么乖，今晚要老老实实坐好，让姐姐帮你把尾巴梳顺，不许乱动。”</p>
+            </div>
+          </blockquote>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <!-- ==================== 收官附录 · 曜石黑金工程规范 ==================== -->
+  <section id="appendix" class="scroll-mt-16 print-break-before bg-obsidianDeep text-ivory border-t-2 border-gold py-16 sm:py-24 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-6xl mx-auto space-y-12">
+      <!-- Appendix Title -->
+      <div class="text-center border-b border-gold/30 pb-8">
+        <p class="font-cinzel text-xs sm:text-sm tracking-[0.38em] text-gold uppercase mb-2">
+          TECHNICAL APPENDIX · MASTER ENGINEERING SPECIFICATIONS
+        </p>
+        <h2 class="font-mincho text-2xl sm:text-3xl font-semibold tracking-[0.2em] text-goldLight">
+          ✦ 附录：曜石黑金美术工程与防跑偏规范 ✦
+        </h2>
+        <p class="text-xs sm:text-sm text-ivory/60 mt-3 tracking-widest">
+          本板块专供约稿画师参考与 AI 生图参数锁死，与正文档案视觉严格分离
+        </p>
+      </div>
+
+      <!-- Full-Width 16:9 Composite Three-View Pro (Plan A: Framed Warm Ivory Mat inside Obsidian) -->
+      <div class="print-avoid-break space-y-3">
+        <div class="flex items-baseline justify-between">
+          <h3 class="text-base font-semibold text-goldLight tracking-widest">0. 工程总览 · 合成角色三视图 Pro（16:9）</h3>
+          <span class="font-playfair italic text-xs text-gold/80">Orthographic Three-View Master Sheet</span>
+        </div>
+        <div
+          class="art-slot group relative w-full aspect-video rounded-2xl overflow-hidden border border-gold/55 shadow-2xl cursor-pointer transition-all hover:border-gold"
+          data-slot-id="three-view-pro"
+          data-title="16:9 合成角色三视图 Pro"
+          data-subtitle="Orthographic Three-View Master Sheet"
+          data-blend-mode="framed-ivory"
+        ></div>
+      </div>
+
+      <!-- 1. Height Scale + 2. Standard Hex Palette -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <!-- Height Scale -->
+        <div class="print-avoid-break bg-obsidian border border-gold/35 rounded-2xl p-6 sm:p-7">
+          <div class="flex items-baseline justify-between border-b border-gold/25 pb-3 mb-6">
+            <h3 class="text-base font-semibold text-goldLight tracking-widest">1. 工程身高基准刻度</h3>
+            <span class="font-num text-xs text-gold/85">177 cm = 165 cm + 12 cm</span>
+          </div>
+
+          <div class="relative pl-6 border-l border-gold/40 space-y-3.5 text-sm">
+            <div class="relative flex items-baseline justify-between gap-4">
+              <span class="absolute -left-[29px] top-1.5 w-2.5 h-2.5 rounded-full bg-gold"></span>
+              <span class="font-num font-bold text-goldLight text-sm w-20 shrink-0">177 cm</span>
+              <span class="text-ivory/85 flex-1">头顶基准（不含猫耳尖）</span>
+            </div>
+            <div class="relative flex items-baseline justify-between gap-4">
+              <span class="absolute -left-[28px] top-2 w-2 h-2 rounded-full bg-gold/60"></span>
+              <span class="font-num font-bold text-goldLight/90 text-sm w-20 shrink-0">154 cm</span>
+              <span class="text-ivory/80 flex-1">下巴下缘基准线</span>
+            </div>
+            <div class="relative flex items-baseline justify-between gap-4">
+              <span class="absolute -left-[28px] top-2 w-2 h-2 rounded-full bg-gold/60"></span>
+              <span class="font-num font-bold text-goldLight/90 text-sm w-20 shrink-0">145 cm</span>
+              <span class="text-ivory/80 flex-1">肩峰水平基准线</span>
+            </div>
+            <div class="relative flex items-baseline justify-between gap-4">
+              <span class="absolute -left-[28px] top-2 w-2 h-2 rounded-full bg-gold/60"></span>
+              <span class="font-num font-bold text-goldLight/90 text-sm w-20 shrink-0">118 cm</span>
+              <span class="text-ivory/80 flex-1">高腰最细腰线基准</span>
+            </div>
+            <div class="relative flex items-baseline justify-between gap-4">
+              <span class="absolute -left-[28px] top-2 w-2 h-2 rounded-full bg-gold/60"></span>
+              <span class="font-num font-bold text-goldLight/90 text-sm w-20 shrink-0">100 cm</span>
+              <span class="text-ivory/80 flex-1">最大臀围水平线（臀线）</span>
+            </div>
+            <div class="relative flex items-baseline justify-between gap-4 bg-crimson/25 border border-crimson/70 rounded-lg px-3 py-2 -mx-3">
+              <span class="absolute -left-[18px] top-3.5 w-3 h-3 rounded-full bg-crimson ring-2 ring-gold"></span>
+              <span class="font-num font-bold text-goldLight text-sm w-20 shrink-0">97 cm</span>
+              <span class="text-white font-medium flex-1">包臀裙下摆基准（严格平齐西装袖口）</span>
+            </div>
+            <div class="relative flex items-baseline justify-between gap-4">
+              <span class="absolute -left-[28px] top-2 w-2 h-2 rounded-full bg-gold/60"></span>
+              <span class="font-num font-bold text-goldLight/90 text-sm w-20 shrink-0">60 cm</span>
+              <span class="text-ivory/80 flex-1">膝盖中线基准</span>
+            </div>
+            <div class="relative flex items-baseline justify-between gap-4">
+              <span class="absolute -left-[28px] top-2 w-2 h-2 rounded-full bg-crimson"></span>
+              <span class="font-num font-bold text-goldLight/90 text-sm w-20 shrink-0">12 cm</span>
+              <span class="text-ivory/80 flex-1">高跟鞋后跟高度（足跟）</span>
+            </div>
+            <div class="relative flex items-baseline justify-between gap-4">
+              <span class="absolute -left-[29px] top-1.5 w-2.5 h-2.5 rounded-full bg-gold"></span>
+              <span class="font-num font-bold text-goldLight text-sm w-20 shrink-0">0 cm</span>
+              <span class="text-ivory/85 flex-1">地面水平零点基准</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Standard Hex Palette -->
+        <div class="print-avoid-break bg-obsidian border border-gold/35 rounded-2xl p-6 sm:p-7 flex flex-col justify-between">
+          <div>
+            <div class="flex items-baseline justify-between border-b border-gold/25 pb-3 mb-6">
+              <h3 class="text-base font-semibold text-goldLight tracking-widest">2. 角色标准色卡（Hex）</h3>
+              <span class="no-print text-xs text-ivory/55">点击色卡复制色值</span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+              <button
+                type="button"
+                onclick="copyHex('#1D203D → #47255B')"
+                class="flex items-center gap-3.5 p-3 rounded-xl bg-obsidianDeep border border-gold/25 hover:border-gold transition-all text-left group"
+              >
+                <span class="w-10 h-10 rounded-full border border-gold/50 shrink-0" style="background: linear-gradient(135deg, #1D203D, #47255B);"></span>
+                <div>
+                  <div class="text-xs text-ivory/90 font-medium">黑曜蓝紫（发色/猫耳）</div>
+                  <div class="font-num text-xs text-goldLight group-hover:underline">#1D203D → #47255B</div>
+                </div>
+              </button>
+
+              <button
+                type="button"
+                onclick="copyHex('#141519')"
+                class="flex items-center gap-3.5 p-3 rounded-xl bg-obsidianDeep border border-gold/25 hover:border-gold transition-all text-left group"
+              >
+                <span class="w-10 h-10 rounded-full border border-gold/50 shrink-0" style="background: #141519;"></span>
+                <div>
+                  <div class="text-xs text-ivory/90 font-medium">哑光纯黑（西装/手套）</div>
+                  <div class="font-num text-xs text-goldLight group-hover:underline">#141519</div>
+                </div>
+              </button>
+
+              <button
+                type="button"
+                onclick="copyHex('#C8A86B')"
+                class="flex items-center gap-3.5 p-3 rounded-xl bg-obsidianDeep border border-gold/25 hover:border-gold transition-all text-left group"
+              >
+                <span class="w-10 h-10 rounded-full border border-gold/50 shrink-0" style="background: #C8A86B;"></span>
+                <div>
+                  <div class="text-xs text-ivory/90 font-medium">香槟金（精饰滚边）</div>
+                  <div class="font-num text-xs text-goldLight group-hover:underline">#C8A86B</div>
+                </div>
+              </button>
+
+              <button
+                type="button"
+                onclick="copyHex('#B52328')"
+                class="flex items-center gap-3.5 p-3 rounded-xl bg-obsidianDeep border border-gold/25 hover:border-gold transition-all text-left group"
+              >
+                <span class="w-10 h-10 rounded-full border border-gold/50 shrink-0" style="background: #B52328;"></span>
+                <div>
+                  <div class="text-xs text-ivory/90 font-medium">复古正红（唇/甲/鞋底）</div>
+                  <div class="font-num text-xs text-goldLight group-hover:underline">#B52328</div>
+                </div>
+              </button>
+
+              <button
+                type="button"
+                onclick="copyHex('#F6D7C7')"
+                class="flex items-center gap-3.5 p-3 rounded-xl bg-obsidianDeep border border-gold/25 hover:border-gold transition-all text-left group"
+              >
+                <span class="w-10 h-10 rounded-full border border-gold/50 shrink-0" style="background: #F6D7C7;"></span>
+                <div>
+                  <div class="text-xs text-ivory/90 font-medium">白皙暖肤色</div>
+                  <div class="font-num text-xs text-goldLight group-hover:underline">#F6D7C7</div>
+                </div>
+              </button>
+
+              <button
+                type="button"
+                onclick="copyHex('#2E2220')"
+                class="flex items-center gap-3.5 p-3 rounded-xl bg-obsidianDeep border border-gold/25 hover:border-gold transition-all text-left group"
+              >
+                <span class="w-10 h-10 rounded-full border border-gold/50 shrink-0" style="background: #2E2220;"></span>
+                <div>
+                  <div class="text-xs text-ivory/90 font-medium">透肉黑丝 / 蕾丝</div>
+                  <div class="font-num text-xs text-goldLight group-hover:underline">#2E2220</div>
+                </div>
+              </button>
+            </div>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-gold/20 text-xs text-ivory/65 leading-6">
+            ✦ 色彩搭配原则：全身以四层递进黑色质感为基底，由香槟金四芒星精饰勾勒轮廓，再以丝绒红唇、正红美甲、红底高跟与足尖隐秘正红形成四重正红闭环。
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. Four-Tier Black Material System -->
+      <div class="print-avoid-break bg-obsidian border border-gold/35 rounded-2xl p-6 sm:p-7">
+        <div class="flex items-baseline justify-between border-b border-gold/25 pb-3 mb-6">
+          <h3 class="text-base font-semibold text-goldLight tracking-widest">3. 四大黑色材质层级与光影规范</h3>
+          <span class="font-playfair italic text-xs text-gold/80">Four-Tier Black Material System</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-sm leading-7">
+          <div class="p-4 rounded-xl bg-obsidianDeep border border-gold/20">
+            <div class="text-goldLight font-semibold mb-1">① 哑光精纺西装（及对外黑手套）</div>
+            <p class="text-ivory/80">修身短款纯黑哑光面料，吸光沉稳、折痕利落，作为全身最深沉的基底。</p>
+          </div>
+          <div class="p-4 rounded-xl bg-obsidianDeep border border-crimson/45">
+            <div class="text-goldLight font-semibold mb-1">② 微丝光纯黑一步裙</div>
+            <p class="text-ivory/80">
+              高支精纺微丝光面料，<strong class="text-white">背视图在左右臀峰受光面呈现柔和饱满的双半球微丝光漫反射高光</strong>，自然塑造 95 cm 后翘体积感。
+            </p>
+          </div>
+          <div class="p-4 rounded-xl bg-obsidianDeep border border-gold/20">
+            <div class="text-goldLight font-semibold mb-1">③ 光泽透肉黑丝</div>
+            <p class="text-ivory/80">超薄紧致丝滑黑丝，随腿部轮廓呈现自然透肉暖肤过渡与柔和纵向高光。</p>
+          </div>
+          <div class="p-4 rounded-xl bg-obsidianDeep border border-gold/20">
+            <div class="text-goldLight font-semibold mb-1">④ 镜面红底漆皮鞋</div>
+            <p class="text-ivory/80">12 cm 镜面高反光黑漆皮尖头细高跟（鞋头与后跟外侧饰迷你四芒星），配高饱和正红漆面鞋底。</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. Master Anti-Drift Locklist -->
+      <div class="print-avoid-break bg-obsidian border border-gold/35 rounded-2xl p-6 sm:p-7">
+        <div class="flex items-baseline justify-between border-b border-gold/25 pb-3 mb-6">
+          <h3 class="text-base font-semibold text-goldLight tracking-widest">4. 核心防跑偏锁定清单（Master Locklist）</h3>
+          <span class="font-playfair italic text-xs text-crimson">Strict Consistency Rules</span>
+        </div>
+
+        <ul class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm leading-7 text-ivory/85">
+          <li class="flex items-start gap-3 p-4 rounded-xl bg-obsidianDeep border border-gold/20">
+            <span class="text-crimson font-bold mt-0.5">✦</span>
+            <div>
+              <strong class="text-goldLight block mb-0.5">严格无尾</strong>
+              仅保留深蓝黑猫耳（内耳覆白绒毛），任何视角均<strong class="text-white">不可绘制猫尾</strong>。
+            </div>
+          </li>
+          <li class="flex items-start gap-3 p-4 rounded-xl bg-obsidianDeep border border-gold/20">
+            <span class="text-crimson font-bold mt-0.5">✦</span>
+            <div>
+              <strong class="text-goldLight block mb-0.5">97 cm 裙摆死锁</strong>
+              包臀裙下摆必须严格平齐西装袖口并锁定于 <strong class="text-white">97 cm</strong> 标线，严禁擅自拉长遮盖臀下缘。
+            </div>
+          </li>
+          <li class="flex items-start gap-3 p-4 rounded-xl bg-obsidianDeep border border-gold/20">
+            <span class="text-crimson font-bold mt-0.5">✦</span>
+            <div>
+              <strong class="text-goldLight block mb-0.5">异色瞳与左胯腰链锁定</strong>
+              角色自身右眼玫瑰粉 / 左眼琥珀金（带四芒星高光）；单层细金腰链副链与垂坠大四芒星固定位于<strong class="text-white">角色左侧胯部</strong>，三视图空间 100% 自洽。
+            </div>
+          </li>
+          <li class="flex items-start gap-3 p-4 rounded-xl bg-obsidianDeep border border-gold/20">
+            <span class="text-crimson font-bold mt-0.5">✦</span>
+            <div>
+              <strong class="text-goldLight block mb-0.5">四重正红与鞋饰细节</strong>
+              唇涂<strong class="text-white">丝绒复古正红口红</strong>，双手亮面正红美甲；12 cm 红底高跟鞋头与后跟外侧缀迷你四芒星金饰；对外执勤时佩戴黑手套，面对主人与姐妹时裸手。
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Footer -->
+      <footer class="text-center pt-6 border-t border-gold/20 text-xs text-ivory/50 tracking-[0.26em]">
+        <span class="font-cinzel">GRAND FAMILIA · CARBON</span> — GF · 卡尔本 官方角色设定画册 · 典藏版
+      </footer>
+    </div>
+  </section>
+
+  <!-- ==================== FULLSCREEN LIGHTBOX MODAL ==================== -->
+  <div
+    id="lightbox-modal"
+    class="no-print hidden fixed inset-0 z-50 bg-obsidianDeep/94 backdrop-blur-md flex items-center justify-center p-4 sm:p-8"
+    onclick="closeLightbox()"
+  >
+    <button
+      type="button"
+      onclick="closeLightbox()"
+      class="absolute top-5 right-5 w-10 h-10 rounded-full bg-obsidian border border-gold/55 text-goldLight hover:bg-gold hover:text-obsidian transition-colors flex items-center justify-center text-lg"
+      aria-label="关闭全屏鉴赏"
+    >
+      ✕
+    </button>
+    <div class="max-w-6xl max-h-[90vh] flex flex-col items-center" onclick="event.stopPropagation()">
+      <div id="lightbox-frame" class="rounded-xl border border-gold/45 shadow-2xl overflow-hidden bg-ivory">
+        <img id="lightbox-img" src="" alt="" class="max-w-full max-h-[80vh] object-contain block" />
+      </div>
+      <p id="lightbox-caption" class="mt-3 text-sm text-goldLight tracking-widest"></p>
+    </div>
+  </div>
+
+  <!-- ==================== TOAST NOTIFICATION ==================== -->
+  <div
+    id="toast"
+    class="no-print fixed bottom-6 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 translate-y-3 transition-all duration-300 bg-obsidian text-goldLight border border-gold/60 px-5 py-2.5 rounded-full text-xs sm:text-sm tracking-wider shadow-xl flex items-center gap-2"
+  >
+    <span class="text-gold">✦</span>
+    <span id="toast-msg">已完成</span>
+  </div>
+
+  <!-- ==================== INTERACTIVE ARTBOOK SCRIPT ==================== -->
+  <script>
+    // -------------------- TOAST HELPER --------------------
+    let toastTimer = null;
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toast-msg').textContent = msg;
+      toast.classList.remove('opacity-0', 'translate-y-3');
+      toast.classList.add('opacity-100', 'translate-y-0');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.remove('opacity-100', 'translate-y-0');
+        toast.classList.add('opacity-0', 'translate-y-3');
+      }, 2400);
+    }
+
+    // -------------------- CLIPBOARD COPY (iFrame Safe) --------------------
+    function copyHex(text) {
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        showToast(`已复制标准色值：${text}`);
+      } catch (err) {
+        showToast(`请手动复制色值：${text}`);
+      } finally {
+        document.body.removeChild(textarea);
+      }
+    }
+
+    // -------------------- ASTROLABE WATERMARK SVG (Plan A for 9:16 Portraits) --------------------
+    const ASTROLABE_SVG = `
+      <svg class="art-watermark absolute inset-0 w-full h-full pointer-events-none opacity-65 transition-opacity duration-300" viewBox="0 0 450 800" preserveAspectRatio="xMidYMid slice" fill="none">
+        <defs>
+          <radialGradient id="astroGlowV4" cx="50%" cy="46%" r="52%">
+            <stop offset="0%" stop-color="#E5CFA0" stop-opacity="0.22"/>
+            <stop offset="65%" stop-color="#FAF7F0" stop-opacity="0.04"/>
+            <stop offset="100%" stop-color="#FAF7F0" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <rect width="450" height="800" fill="url(#astroGlowV4)"/>
+        <g stroke="#C8A86B" stroke-opacity="0.32" stroke-width="0.9">
+          <circle cx="225" cy="370" r="195"/>
+          <circle cx="225" cy="370" r="168" stroke-dasharray="4 6"/>
+          <circle cx="225" cy="370" r="122"/>
+          <line x1="225" y1="60" x2="225" y2="680" stroke-opacity="0.2"/>
+          <line x1="20" y1="370" x2="430" y2="370" stroke-opacity="0.2"/>
+        </g>
+        <path d="M225 188 L234 358 L404 370 L234 382 L225 552 L216 382 L46 370 L216 358 Z" fill="#C8A86B" fill-opacity="0.1"/>
+        <path d="M225 270 L230 364 L324 370 L230 376 L225 470 L220 376 L126 370 L220 364 Z" fill="#C8A86B" fill-opacity="0.16"/>
+        <path d="M72 135 L75 144 L84 147 L75 150 L72 159 L69 150 L60 147 L69 144 Z" fill="#C8A86B" fill-opacity="0.45"/>
+        <path d="M378 615 L381 624 L390 627 L381 630 L378 639 L375 630 L366 627 L375 624 Z" fill="#C8A86B" fill-opacity="0.45"/>
+      </svg>
+    `;
+
+    // -------------------- DEFAULT LOCAL RELATIVE ARTWORK PATHS --------------------
+    // Automatically tries multiple directory depths (画册/竖屏, 画册, GF卡尔本, Gemini娘设定)
+    const DEFAULT_ART_PATHS = {
+      'cover-4k': [
+        '../../pro修改图片/4k封面图pro.png',
+        '../pro修改图片/4k封面图pro.png',
+        'pro修改图片/4k封面图pro.png',
+        'GF卡尔本/pro修改图片/4k封面图pro.png',
+      ],
+      'portrait-front': [
+        '../../pro修改图片/官方档案图左pro.jpg',
+        '../pro修改图片/官方档案图左pro.jpg',
+        'pro修改图片/官方档案图左pro.jpg',
+        'GF卡尔本/pro修改图片/官方档案图左pro.jpg',
+      ],
+      'portrait-glance': [
+        '../../pro修改图片/官方档案图右pro.jpg',
+        '../pro修改图片/官方档案图右pro.jpg',
+        'pro修改图片/官方档案图右pro.jpg',
+        'GF卡尔本/pro修改图片/官方档案图右pro.jpg',
+      ],
+      'view-front-pro': [
+        '../../pro修改图片/卡尔本正视图pro.jpg',
+        '../pro修改图片/卡尔本正视图pro.jpg',
+        'pro修改图片/卡尔本正视图pro.jpg',
+        'GF卡尔本/pro修改图片/卡尔本正视图pro.jpg',
+      ],
+      'view-side-pro': [
+        '../../pro修改图片/卡尔本侧视图pro.jpg',
+        '../pro修改图片/卡尔本侧视图pro.jpg',
+        'pro修改图片/卡尔本侧视图pro.jpg',
+        'GF卡尔本/pro修改图片/卡尔本侧视图pro.jpg',
+      ],
+      'view-back-pro': [
+        '../../pro修改图片/卡尔本背视图pro.jpg',
+        '../pro修改图片/卡尔本背视图pro.jpg',
+        'pro修改图片/卡尔本背视图pro.jpg',
+        'GF卡尔本/pro修改图片/卡尔本背视图pro.jpg',
+      ],
+      'three-view-pro': [
+        '../../pro修改图片/卡尔本三视图pro.jpg',
+        '../pro修改图片/卡尔本三视图pro.jpg',
+        'pro修改图片/卡尔本三视图pro.jpg',
+        'GF卡尔本/pro修改图片/卡尔本三视图pro.jpg',
+      ],
+    };
+
+    // -------------------- ARTWORK SLOT INITIALIZER (With Tailored Plan A Blend) --------------------
+    function initArtSlots() {
+      const slots = document.querySelectorAll('.art-slot');
+      slots.forEach((slot) => {
+        const id = slot.dataset.slotId;
+        const title = slot.dataset.title || '典藏画作';
+        const subtitle = slot.dataset.subtitle || '';
+        const blendMode = slot.dataset.blendMode || 'none'; // 'none' | 'astrolabe' | 'pure' | 'framed-ivory'
+
+        const isBlendSupported = blendMode !== 'none';
+        let blendActive = isBlendSupported;
+
+        // Background classes per blend mode
+        let stageBgClass = 'bg-ivory';
+        let outerFrameHtml = '';
+        let watermarkHtml = '';
+
+        if (blendMode === 'astrolabe') {
+          stageBgClass = 'bg-[#FAF7F0]';
+          watermarkHtml = ASTROLABE_SVG;
+        } else if (blendMode === 'pure') {
+          stageBgClass = 'bg-[#FAF7F0]';
+        } else if (blendMode === 'framed-ivory') {
+          stageBgClass = 'bg-[#FAF7F0] p-2.5 sm:p-4';
+          outerFrameHtml = `
+            <div class="pointer-events-none absolute inset-2 sm:inset-3 rounded-xl border border-gold/55 z-10"></div>
+          `;
+        }
+
+        const imgBlendClass = blendActive ? 'blend-multiply' : '';
+        const imgFitClass = 'object-contain';
+
+        slot.innerHTML = `
+          <div class="art-stage relative w-full h-full flex items-center justify-center overflow-hidden ${stageBgClass} transition-colors duration-300">
+            ${watermarkHtml}
+            ${outerFrameHtml}
+
+            <img
+              id="img-${id}"
+              src=""
+              alt="${title}"
+              class="hidden relative z-10 w-full h-full ${imgFitClass} ${imgBlendClass} transition-transform duration-500 group-hover:scale-[1.012]"
+            />
+
+            <!-- Empty Placeholder -->
+            <div id="empty-${id}" class="relative z-10 p-6 text-center flex flex-col items-center justify-center max-w-md">
+              <span class="text-gold text-2xl sm:text-3xl mb-2">✦</span>
+              <p class="font-mincho text-sm sm:text-base font-semibold text-obsidian tracking-[0.16em]">${title}</p>
+              <p class="font-playfair italic text-xs text-goldDark mt-1">${subtitle}</p>
+              <span class="no-print mt-4 px-4 py-1.5 rounded-full border border-gold/60 bg-ivoryCard/90 text-xs text-obsidian group-hover:bg-obsidian group-hover:text-goldLight transition-colors tracking-wider">
+                点击或拖入本地原画
+              </span>
+            </div>
+
+            <!-- Hover Controls (Auto-hidden in print) -->
+            <div
+              id="controls-${id}"
+              class="no-print hidden absolute top-3 right-3 z-20 flex items-center gap-1.5 opacity-0 group-hover:opacity-100 transition-opacity duration-200"
+            >
+              ${
+                isBlendSupported
+                  ? `<button
+                      type="button"
+                      id="blend-btn-${id}"
+                      class="px-2.5 py-1 rounded-full bg-obsidian/85 text-goldLight border border-gold/55 text-[11px] hover:bg-gold hover:text-obsidian transition-colors tracking-wider shadow"
+                    >
+                      融纸：开
+                    </button>`
+                  : ''
+              }
+              <button
+                type="button"
+                id="replace-btn-${id}"
+                class="px-3 py-1 rounded-full bg-obsidian/85 text-goldLight border border-gold/55 text-[11px] hover:bg-gold hover:text-obsidian transition-colors tracking-wider shadow"
+              >
+                更换
+              </button>
+            </div>
+          </div>
+          <input type="file" id="input-${id}" accept="image/*" class="hidden" />
+        `;
+
+        const stage = slot.querySelector('.art-stage');
+        const watermarkEl = slot.querySelector('.art-watermark');
+        const imgEl = document.getElementById(`img-${id}`);
+        const emptyEl = document.getElementById(`empty-${id}`);
+        const controlsEl = document.getElementById(`controls-${id}`);
+        const replaceBtn = document.getElementById(`replace-btn-${id}`);
+        const blendBtn = document.getElementById(`blend-btn-${id}`);
+        const fileInput = document.getElementById(`input-${id}`);
+
+        function showLoadedImage(src) {
+          imgEl.src = src;
+          imgEl.classList.remove('hidden');
+          emptyEl.classList.add('hidden');
+          controlsEl.classList.remove('hidden');
+        }
+
+        // Auto-load local relative artwork with dual-path fallback (zero broken icon if offline/preview)
+        function tryAutoLoadPaths(paths, idx = 0) {
+          if (!paths || idx >= paths.length) return;
+          const probe = new Image();
+          probe.onload = () => {
+            showLoadedImage(paths[idx]);
+          };
+          probe.onerror = () => {
+            tryAutoLoadPaths(paths, idx + 1);
+          };
+          probe.src = paths[idx];
+        }
+        tryAutoLoadPaths(DEFAULT_ART_PATHS[id]);
+
+        function loadFile(file) {
+          if (!file || !file.type.startsWith('image/')) {
+            showToast('请拖入有效的图片文件（PNG / JPG / WEBP）');
+            return;
+          }
+          const reader = new FileReader();
+          reader.onload = (e) => {
+            showLoadedImage(e.target.result);
+            showToast(`已载入：${title}`);
+          };
+          reader.readAsDataURL(file);
+        }
+
+        slot.addEventListener('click', () => {
+          if (!imgEl.classList.contains('hidden') && imgEl.src) {
+            openLightbox(imgEl.src, `${title} · ${subtitle}`, blendActive);
+          } else {
+            fileInput.click();
+          }
+        });
+
+        replaceBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          fileInput.click();
+        });
+
+        if (blendBtn) {
+          blendBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            blendActive = !blendActive;
+            if (blendActive) {
+              imgEl.classList.add('blend-multiply');
+              stage.classList.remove('bg-white');
+              stage.classList.add('bg-[#FAF7F0]');
+              if (watermarkEl) watermarkEl.classList.remove('opacity-0');
+              blendBtn.textContent = '融纸：开';
+              showToast(`${title}：已开启方案 A 象牙融纸`);
+            } else {
+              imgEl.classList.remove('blend-multiply');
+              stage.classList.remove('bg-[#FAF7F0]');
+              stage.classList.add('bg-white');
+              if (watermarkEl) watermarkEl.classList.add('opacity-0');
+              blendBtn.textContent = '原图白底';
+              showToast(`${title}：已切换为原图白底`);
+            }
+          });
+        }
+
+        fileInput.addEventListener('change', (e) => {
+          if (e.target.files[0]) loadFile(e.target.files[0]);
+          fileInput.value = '';
+        });
+
+        slot.addEventListener('dragover', (e) => {
+          e.preventDefault();
+          slot.classList.add('ring-2', 'ring-gold');
+        });
+        slot.addEventListener('dragleave', () => {
+          slot.classList.remove('ring-2', 'ring-gold');
+        });
+        slot.addEventListener('drop', (e) => {
+          e.preventDefault();
+          slot.classList.remove('ring-2', 'ring-gold');
+          if (e.dataTransfer.files[0]) loadFile(e.dataTransfer.files[0]);
+        });
+      });
+    }
+
+    // -------------------- FULLSCREEN LIGHTBOX --------------------
+    function openLightbox(src, caption, useBlend) {
+      const img = document.getElementById('lightbox-img');
+      const frame = document.getElementById('lightbox-frame');
+      img.src = src;
+      document.getElementById('lightbox-caption').textContent = caption;
+
+      if (useBlend) {
+        frame.classList.remove('bg-white');
+        frame.classList.add('bg-[#FAF7F0]');
+        img.classList.add('blend-multiply');
+      } else {
+        frame.classList.remove('bg-[#FAF7F0]');
+        frame.classList.add('bg-white');
+        img.classList.remove('blend-multiply');
+      }
+
+      document.getElementById('lightbox-modal').classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightbox-modal').classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeLightbox();
+    });
+
+    window.addEventListener('DOMContentLoaded', () => {
+      initArtSlots();
+    });
+  </script>
+</body>
+</html>
