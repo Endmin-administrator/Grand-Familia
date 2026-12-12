@@ -1,6 +1,6 @@
 # ✦ Grand Familia（赫耀家族）官方角色设定画册
 
-> **做着好玩的原创角色企划，欢迎参观！**
+> **纯AI制作，做着好玩的原创角色企划，欢迎参观！**
 >
 > 🌐 **在线典藏画册入口**：[点击打开《GF · 卡尔本》官方设定画册](https://endmin-administrator.github.io/Grand-Familia/)
 
